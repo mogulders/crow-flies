@@ -1,0 +1,16 @@
+{
+    "name": "crow-flies",
+    "version": "1.0.6",
+    "description": "this is the distance in both km and miles as the crow flies based on two lat and longs",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [
+        "npm",
+        "npm-crow-flies",
+        "crow-flies"
+    ],
+    "author": "mogulders",
+    "license": "ISC"
+}
